@@ -5313,6 +5313,108 @@
   ]
  },
  {
+  "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi",
+  "kind": "hsg",
+  "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 phường Giảng Võ – Hà Nội",
+  "grade": 9,
+  "year": 2026,
+  "province": "Hà Nội",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/11/de-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-i-1",
+    "label": "Bài I.1",
+    "text": "Giải phương trình $x^2 - 3x + 1 = \\sqrt{x - 2}$.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-i-2",
+    "label": "Bài I.2",
+    "text": "Cho $x, y, z$ là các số thực thỏa mãn $x^2 - yz = y^2 - zx = z^2 - xy = 2$. Tính giá trị của biểu thức $P = xy + yz + zx$.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-ii-1",
+    "label": "Bài II.1",
+    "text": "Cho $a, b, c$ là các số nguyên thỏa mãn $a + b + c + abc$ chia hết cho $3$. Chứng minh rằng $(a + b)(b + c)(c + a)$ chia hết cho $6$.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-ii-2",
+    "label": "Bài II.2",
+    "text": "Tìm tất cả các cặp số nguyên $(x, y)$ thỏa mãn $x^3 + y^3 = (x + y + 3)^2 - 11$.",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-iii",
+    "label": "Bài III",
+    "text": "Với các số thực $x, y, z$ không âm thỏa mãn $x + y + z = 3$, tìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức $$P = \\sqrt{x(y + 3)} + \\sqrt{y(z + 3)} + \\sqrt{z(x + 3)}.$$",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-iv-1",
+    "label": "Bài IV.1",
+    "text": "Cho tam giác $ABC$ có hai đường phân giác trong của $\\widehat{ABC}$ và $\\widehat{ACB}$ lần lượt cắt các cạnh $AC$, $AB$ tại $D$ và $E$. Gọi $I$ là giao điểm của đường thẳng $BD$ và đường thẳng $CE$.\n\nChứng minh rằng $\\widehat{BIC} = 90^\\circ + \\dfrac{1}{2}\\widehat{BAC}$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-iv-2",
+    "label": "Bài IV.2",
+    "text": "Cho tam giác $ABC$ có hai đường phân giác trong của $\\widehat{ABC}$ và $\\widehat{ACB}$ lần lượt cắt các cạnh $AC$, $AB$ tại $D$ và $E$. Gọi $I$ là giao điểm của đường thẳng $BD$ và đường thẳng $CE$.\n\nQua điểm $D$ kẻ đường thẳng song song với đường thẳng $CE$, cắt đoạn thẳng $AE$ tại điểm $F$. Qua điểm $I$ kẻ đường thẳng vuông góc với đường thẳng $BC$, cắt $BC$ tại điểm $H$. Chứng minh rằng $\\dfrac{AF}{FE} = \\dfrac{AB}{BC}$ và $\\dfrac{BH}{CH} = \\dfrac{AB + BC - AC}{AC + BC - AB}$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-iv-3",
+    "label": "Bài IV.3",
+    "text": "Cho tam giác $ABC$ có hai đường phân giác trong của $\\widehat{ABC}$ và $\\widehat{ACB}$ lần lượt cắt các cạnh $AC$, $AB$ tại $D$ và $E$. Gọi $I$ là giao điểm của đường thẳng $BD$ và đường thẳng $CE$. Qua điểm $D$ kẻ đường thẳng song song với đường thẳng $CE$, cắt đoạn thẳng $AE$ tại điểm $F$.\n\nTrên tia đối của tia $CB$, lấy điểm $K$ sao cho $CK = CD$. Gọi $M, N, P$ lần lượt là trung điểm của các đoạn thẳng $AK, BD, CF$. Chứng minh rằng ba điểm $M, N, P$ thẳng hàng.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-v-1",
+    "label": "Bài V.1",
+    "text": "Tìm tất cả các số nguyên tố $p, q$ sao cho $p - q$ và $pq - 9q$ đồng thời là các số chính phương.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-giang-vo-ha-noi-v-2",
+    "label": "Bài V.2",
+    "text": "Trong một hội trại có không quá $100$ học sinh tham dự, gồm các bạn nam và các bạn nữ. Biết rằng:\ni) mỗi bạn nam quen với đúng $9$ bạn nam khác;\nii) mỗi bạn nam quen với đúng $4$ bạn nữ;\niii) mỗi bạn nữ quen với đúng $5$ bạn nam.\n\nHỏi hội trại đó có nhiều nhất bao nhiêu học sinh tham dự?",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
   "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-hong-bang-hai-phong",
   "kind": "hsg",
   "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 phường Hồng Bàng – Hải Phòng",
