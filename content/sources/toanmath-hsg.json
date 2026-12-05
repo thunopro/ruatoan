@@ -111,6 +111,110 @@
   ]
  },
  {
+  "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong",
+  "kind": "hsg",
+  "title": "Đề chọn học sinh giỏi Toán 9 năm 2026 – 2027 xã Vĩnh Lại – Hải Phòng",
+  "grade": 9,
+  "year": 2027,
+  "province": "Hải Phòng",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-hoc-sinh-gioi-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-1a",
+    "label": "Câu 1a",
+    "text": "Gieo một xúc xắc cân đối và đồng chất hai lần liên tiếp. Tính xác suất của biến cố $A$: \"Tích của hai số chấm xuất hiện trên mặt xúc xắc trong hai lần gieo bằng $6$\".",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-1b",
+    "label": "Câu 1b",
+    "text": "Một công ty dịch vụ cây xanh nhận chăm sóc $100$ khu vườn biệt thự. Khi mức phí dịch vụ là $2$ triệu đồng/khu vườn/tháng, tất cả các gia đình đều đăng ký sử dụng dịch vụ. Bộ phận thị trường khảo sát thấy rằng: Cứ mỗi lần tăng phí dịch vụ thêm $100$ nghìn đồng/tháng cho mỗi khu vườn thì sẽ có $2$ gia đình hủy hợp đồng (không thuê nữa). Hỏi công ty nên niêm yết mức phí dịch vụ là bao nhiêu nghìn đồng/tháng để tổng doanh thu mỗi tháng đạt giá trị lớn nhất?",
+    "topics": [
+     "dai-so",
+     "bat-dang-thuc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-2a",
+    "label": "Câu 2a",
+    "text": "Cho biểu thức: \n$$P = \\frac{x^2 + x}{x^2 - 2x + 1} \\cdot \\left(\\frac{x+1}{x} + \\frac{1}{x-1} + \\frac{2-x^2}{x^2-x}\\right)$$\nvới $x \\neq 0; x \\neq \\pm 1$. Tìm giá trị của $x$ để $P < 1$.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-2b",
+    "label": "Câu 2b",
+    "text": "Giải phương trình: \n$$(x^2 - 4)^2 = 8x + 1$$",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-3-1a",
+    "label": "Câu 3.1a",
+    "text": "Cho nửa đường tròn $(O; R)$ đường kính $AB$. Gọi $C$ là trung điểm của đoạn thẳng $AO$. Đường thẳng $a$ vuông góc với $AB$ tại $C$, cắt nửa đường tròn $(O; R)$ tại $I$. Trên đoạn $CI$ lấy điểm $K$ bất kỳ ($K$ không trùng với $C$ và $I$). Tia $AK$ cắt nửa đường tròn $(O; R)$ tại $M$. Tiếp tuyến của nửa đường tròn $(O; R)$ tại $M$ cắt đường thẳng $a$ tại $N$, tia $BM$ cắt đường thẳng $a$ tại $D$.\n\nChứng minh: Tứ giác $ADMC$ nội tiếp và tam giác $MNK$ là tam giác cân.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-3-1b",
+    "label": "Câu 3.1b",
+    "text": "Cho nửa đường tròn $(O; R)$ đường kính $AB$. Gọi $C$ là trung điểm của đoạn thẳng $AO$. Đường thẳng $a$ vuông góc với $AB$ tại $C$, cắt nửa đường tròn $(O; R)$ tại $I$. Trên đoạn $CI$ lấy điểm $K$ bất kỳ ($K$ không trùng với $C$ và $I$). Tia $AK$ cắt nửa đường tròn $(O; R)$ tại $M$. Tiếp tuyến của nửa đường tròn $(O; R)$ tại $M$ cắt đường thẳng $a$ tại $N$, tia $BM$ cắt đường thẳng $a$ tại $D$.\n\nKhi $K$ là trung điểm của đoạn thẳng $CI$, tính diện tích tam giác $ABD$ theo $R$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-3-2",
+    "label": "Câu 3.2",
+    "text": "Cho tam giác $ABC$ vuông tại $A$, $G$ là trọng tâm của tam giác, một đường thẳng $d$ bất kì đi qua $G$ cắt cạnh $AB, AC$ tại $M, N$.\n\nChứng minh rằng:\n$$\\frac{1}{AM^2} + \\frac{1}{AN^2} \\ge \\frac{9}{BC^2}$$",
+    "topics": [
+     "hinh-hoc",
+     "bat-dang-thuc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-4a",
+    "label": "Câu 4a",
+    "text": "Tìm các số nguyên $x, y$ thỏa mãn: \n$$x^2 - 2y^2 - 2x + 4y - xy - 5 = 0$$",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-4b",
+    "label": "Câu 4b",
+    "text": "Tìm các số nguyên tố $x, y$ sao cho: $x^2 + 3xy + y^2$ là số chính phương.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-xa-vinh-lai-hai-phong-5",
+    "label": "Câu 5",
+    "text": "Cho $a, b, c$ là các số thực dương thỏa mãn $abc = 1$. Tìm giá trị lớn nhất của biểu thức:\n$$P = \\frac{1}{a + 2b + 3} + \\frac{1}{b + 2c + 3} + \\frac{1}{c + 2a + 3}$$",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
   "id": "tm-hsg9-toan-9-nam-2026-2027-xa-do-luong-nghe-an",
   "kind": "hsg",
   "title": "Đề chọn học sinh giỏi Toán 9 năm 2026 – 2027 xã Đô Lương – Nghệ An",
@@ -455,6 +559,100 @@
     "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-vong-2-nam-2026-2027-phuong-truong-vinh-nghe-6",
     "label": "Câu 6",
     "text": "Hai bạn An và Bình cùng nhau tiết kiệm tiền để ủng hộ người nghèo. Biết rằng hai bạn bắt đầu tiết kiệm vào cùng một ngày. Sau 271 ngày, mỗi bạn đều tiết kiệm được 500 000 đồng. Chứng minh trong 271 ngày nói trên, tồn tại 136 ngày mà tổng số tiền tiết kiệm của mỗi bạn trong 136 ngày đó không nhỏ hơn 250 000 đồng.",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi",
+  "kind": "hsg",
+  "title": "Đề khảo sát HSG Toán 9 năm 2026 – 2027 phường Dương Nội – Hà Nội",
+  "grade": 9,
+  "year": 2027,
+  "province": "Hà Nội",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-i-1",
+    "label": "Bài I.1",
+    "text": "Giải phương trình: $x^2 + 4 = 2x(2 - \\sqrt{x - 2})$.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-i-2",
+    "label": "Bài I.2",
+    "text": "Cho $a, b, c$ là các số thực dương thỏa mãn $ab + bc + ca = 11$ và $a^2 + b^2 + c^2 = 14$.\n\nTính giá trị biểu thức\n$$P = \\sqrt{\\frac{(a^2 + 11)(b^2 + 11)}{c^2 + 11}} + \\sqrt{\\frac{(b^2 + 11)(c^2 + 11)}{a^2 + 11}} + \\sqrt{\\frac{(c^2 + 11)(a^2 + 11)}{b^2 + 11}}.$$",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-ii-1",
+    "label": "Bài II.1",
+    "text": "Tìm $x, y$ là các số nguyên thỏa mãn $x^3 y - 1 = 2x^2 + 2x + y$.",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-ii-2",
+    "label": "Bài II.2",
+    "text": "Cho ba số nguyên $a, b, c$ thoả mãn: $a + b + c$ chia hết cho $6$.\n\nChứng minh rằng: $M = (a + b)(b + c)(c + a) - 2abc$ chia hết cho $6$.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-iii",
+    "label": "Bài III",
+    "text": "Cho $x, y$ là hai số thực thoả mãn: $x^2 + 2y^2 + 2xy + 7x + 7y + 10 = 0$.\n\nTìm giá trị nhỏ nhất và giá trị lớn nhất của biểu thức: $A = x + y + 1$.",
+    "topics": [
+     "bat-dang-thuc",
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-iv-1",
+    "label": "Bài IV.1",
+    "text": "Cho tam giác $ABC$ ($AB < AC$), các đường cao $AD, BE, CF$ cắt nhau tại $H$, $M$ là trung điểm $BC$.\n\nTìm số đo của $\\widehat{ACB}$ để $\\widehat{AFE} = \\widehat{DFE}$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-iv-2",
+    "label": "Bài IV.2",
+    "text": "Cho tam giác $ABC$ ($AB < AC$), các đường cao $AD, BE, CF$ cắt nhau tại $H$, $M$ là trung điểm $BC$.\n\nChứng minh: $\\tan A + \\tan B + \\tan C = \\tan A \\cdot \\tan B \\cdot \\tan C$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-iv-3",
+    "label": "Bài IV.3",
+    "text": "Cho tam giác $ABC$ ($AB < AC$), các đường cao $AD, BE, CF$ cắt nhau tại $H$, $M$ là trung điểm $BC$. Đường trung trực của đoạn $BC$ cắt các đường thẳng $AC, AB$ lần lượt tại $P$ và $Q$.\n\nChứng minh rằng trực tâm tam giác $APQ$ thuộc đường thẳng $MH$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-khao-sat-hsg-toan-9-nam-2026-2027-phuong-duong-noi-ha-noi-v",
+    "label": "Bài V",
+    "text": "Cho một tờ giấy trắng, phẳng. Biết mỗi điểm trên đó được tô bằng một trong hai màu xanh, đỏ. Chứng minh rằng tồn tại một tam giác mà ba đỉnh và trọng tâm cùng màu.",
     "topics": [
      "to-hop"
     ],
@@ -1893,6 +2091,122 @@
     "topics": [
      "hinh-hoc",
      "bat-dang-thuc"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi",
+  "kind": "hsg",
+  "title": "Đề chọn học sinh giỏi Toán 9 năm 2026 – 2027 phường Phú Diễn – Hà Nội",
+  "grade": 9,
+  "year": 2026,
+  "province": "Hà Nội",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-hoc-sinh-gioi-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-1-1",
+    "label": "Bài 0.1.1",
+    "text": "Giải phương trình $3x + 4 - (x + 2)\\sqrt{x + 2} = 0$.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-1-2",
+    "label": "Bài 0.1.2",
+    "text": "Một điểm trên mặt phẳng được gọi là điểm hữu tỉ nếu các tọa độ của nó đều là số hữu tỉ. Một đường thẳng được gọi là tốt nếu nó đi qua ít nhất hai điểm hữu tỉ. Chứng minh hoặc bác bỏ nhận định sau: Mỗi điểm trên mặt phẳng đều nằm trên ít nhất một đường thẳng tốt.",
+    "topics": [
+     "dai-so",
+     "so-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-2-1",
+    "label": "Bài 0.2.1",
+    "text": "Nhân dịp kỉ niệm ngày Di sản Văn hoá Việt Nam, một bảo tàng tổ chức trưng bày $48$ bức tranh Đông Hồ hình chữ nhật giống nhau, mỗi bức có chiều rộng $40\\text{ cm}$ và chiều cao $30\\text{ cm}$. Người ta ghép khít các bức tranh này thành một hình chữ nhật lớn gồm các hàng và các cột, sau đó dùng nẹp gỗ để đóng khung viền bao quanh và ngăn cách các bức tranh đó (coi bề rộng của các đường ngăn cách giữa các bức tranh và độ dày của nẹp khung là không đáng kể). Hỏi cần xếp các bức tranh thành bao nhiêu hàng và bao nhiêu cột để tổng chiều dài nẹp gỗ dùng làm khung là nhỏ nhất?",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-2-2",
+    "label": "Bài 0.2.2",
+    "text": "Tìm tất cả các bộ số nguyên dương $(x, y, p)$, trong đó $p$ là số nguyên tố thoả mãn $p - 1 = x^2$ và $2p^2 - 1 = y^2$.",
+    "topics": [
+     "nghiem-nguyen",
+     "so-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-3-1",
+    "label": "Bài 0.3.1",
+    "text": "Cho các số thực $a, b, c$ với $a < b < c$ thoả mãn $a^2 + b - c = b^2 + c - a = c^2 + a - b$. Tìm giá trị nhỏ nhất của $c - a$.",
+    "topics": [
+     "bat-dang-thuc",
+     "dai-so"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-3-2",
+    "label": "Bài 0.3.2",
+    "text": "Cho các số thực $a, b, c$ với $a < b < c$ thoả mãn $a^2 + b - c = b^2 + c - a = c^2 + a - b$. Tìm giá trị lớn nhất của $ac$.",
+    "topics": [
+     "bat-dang-thuc",
+     "dai-so"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-4-1",
+    "label": "Bài 0.4.1",
+    "text": "Cho hai đường tròn $(I)$ và $(J)$ cắt nhau tại $A$ và một điểm khác $A$. Vẽ tiếp tuyến chung $BC$ của hai đường tròn ($B \\in (I)$, $C \\in (J)$) sao cho $\\Delta ABC$ nhọn. Gọi $M$ là trung điểm $BC$ và $H$ là trực tâm $\\Delta ABC$. Chứng minh rằng $AM$ vuông góc với $IJ$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-4-2",
+    "label": "Bài 0.4.2",
+    "text": "Cho hai đường tròn $(I)$ và $(J)$ cắt nhau tại $A$ và một điểm khác $A$. Vẽ tiếp tuyến chung $BC$ của hai đường tròn ($B \\in (I)$, $C \\in (J)$) sao cho $\\Delta ABC$ nhọn. Gọi $M$ là trung điểm $BC$ và $H$ là trực tâm $\\Delta ABC$. Chứng minh rằng trung điểm $N$ của $AH$ nằm trên đường thẳng $IJ$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-4-3",
+    "label": "Bài 0.4.3",
+    "text": "Cho hai đường tròn $(I)$ và $(J)$ cắt nhau tại $A$ và một điểm khác $A$. Vẽ tiếp tuyến chung $BC$ của hai đường tròn ($B \\in (I)$, $C \\in (J)$) sao cho $\\Delta ABC$ nhọn. Gọi $M$ là trung điểm $BC$ và $H$ là trực tâm $\\Delta ABC$. Lấy điểm $Q$ bất kì di chuyển trên đường thẳng $BC$, đường qua $A$ vuông góc với $AQ$ cắt $IJ$ tại $X$. Kẻ $AP$ vuông góc với $QX$ tại $P$. Chứng minh rằng $P$ luôn nằm trên một đường tròn cố định.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-5-1",
+    "label": "Bài 0.5.1",
+    "text": "Cho số nguyên dương $n$, $x$ là một ước dương của $2n^2 - 1$. Chứng minh rằng $x + 1$ không chia hết cho $2n + 1$.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-toan-9-nam-2026-2027-phuong-phu-dien-ha-noi-0-5-2",
+    "label": "Bài 0.5.2",
+    "text": "Cho một tập hợp gồm $15$ phần tử phân biệt, khác $0$ thoả mãn với mọi phần tử $x$ của tập hợp đó thì $1 - \\dfrac{1}{x}$ cũng thuộc tập hợp đó. Tìm số lượng số nguyên tối đa trong tập trên.",
+    "topics": [
+     "to-hop",
+     "dai-so"
     ],
     "level": 3
    }
@@ -5509,6 +5823,100 @@
     "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-hong-bang-hai-phong-5-2",
     "label": "Bài 5.2",
     "text": "Sáu điểm phân biệt thuộc một hình chữ nhật có độ dài các cạnh là $3\\text{ cm}$ và $4\\text{ cm}$ (các điểm này có thể nằm trong hoặc nằm trên cạnh của hình chữ nhật). Chứng minh rằng luôn tồn tại hai điểm trong sáu điểm này mà bình phương khoảng cách giữa chúng nhỏ hơn hoặc bằng $5\\text{ cm}$.",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong",
+  "kind": "hsg",
+  "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 phường Kiến An – Hải Phòng",
+  "grade": 9,
+  "year": 2026,
+  "province": "Hải Phòng",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-1-a",
+    "label": "Câu 1.a",
+    "text": "Điền 10 số $0; 1; 2; 3; 4; 5; 6; 8; 9; 12$ vào 10 ô của bảng bậc thang (gồm 4 hàng từ dưới lên: hàng 1 có 4 ô, hàng 2 có 3 ô, hàng 3 có 2 ô, hàng 4 có 1 ô; các cột xếp thẳng hàng từ trái sang phải: cột 1 có 4 ô, cột 2 có 3 ô, cột 3 có 2 ô, cột 4 có 1 ô), mỗi ô một số, mỗi số dùng một lần. Tính xác suất để hiệu hai số bất kì trên cùng cột hoặc trên cùng hàng không chia hết cho $4$.",
+    "topics": [
+     "to-hop",
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-1-b",
+    "label": "Câu 1.b",
+    "text": "Trong cuộc thi “Đố vui Toán học”, mỗi thí sinh phải trả lời 15 câu hỏi của ban tổ chức. Mỗi câu hỏi gồm bốn phương án, trong đó chỉ có một phương án đúng. Với mỗi câu hỏi, nếu trả lời đúng thì được cộng 5 điểm, trả lời sai bị trừ 2 điểm. Khi bắt đầu cuộc thi mỗi thí sinh có sẵn 25 điểm. Thí sinh nào đạt từ 60 điểm trở lên sẽ được vào vòng tiếp theo. Hỏi thí sinh phải trả lời đúng ít nhất bao nhiêu câu thì được vào vòng thi tiếp theo?",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-2-a",
+    "label": "Câu 2.a",
+    "text": "Cho $x, y, z$ là các số thực dương thỏa mãn $x + y + z + \\sqrt{4}\\relax \\text{sai OCR, đề là: } x + y + z + \\sqrt{xyz} = 4$. Rút gọn biểu thức:\n$$B = \\sqrt{x(4 - y)(4 - z)} + \\sqrt{y(4 - z)(4 - x)} + \\sqrt{z(4 - x)(4 - y)} - \\sqrt{xyz}.$$",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-2-b",
+    "label": "Câu 2.b",
+    "text": "Giải hệ phương trình:\n$$\\begin{cases} x^3 + 2xy^2 + 12y = 0 \\\\ 8y^2 + x^2 = 12 \\end{cases}$$",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-3-a",
+    "label": "Câu 3.a",
+    "text": "Cho nửa đường tròn đường kính $BC = 2R$ và $A$ là điểm di động trên nửa đường tròn đó. Gọi $D$ là hình chiếu vuông góc của $A$ lên $BC$ và $M, N$ lần lượt là tâm đường tròn nội tiếp các tam giác $ABD, ACD$.\n\nChứng minh $CN$ vuông góc với $AM$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-3-b",
+    "label": "Câu 3.b",
+    "text": "Cho nửa đường tròn đường kính $BC = 2R$ và $A$ là điểm di động trên nửa đường tròn đó. Gọi $D$ là hình chiếu vuông góc của $A$ lên $BC$ và $M, N$ lần lượt là tâm đường tròn nội tiếp các tam giác $ABD, ACD$.\n\nChứng minh $\\Delta DMN$ đồng dạng $\\Delta DBA$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-3-c",
+    "label": "Câu 3.c",
+    "text": "Cho nửa đường tròn đường kính $BC = 2R$ và $A$ là điểm di động trên nửa đường tròn đó. Gọi $D$ là hình chiếu vuông góc của $A$ lên $BC$ và $M, N$ lần lượt là tâm đường tròn nội tiếp các tam giác $ABD, ACD$.\n\nGọi $d$ là đường thẳng đi qua $A$ và vuông góc với $MN$. Chứng minh đường thẳng $d$ luôn đi qua một điểm cố định.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-4",
+    "label": "Câu 4",
+    "text": "Cho các số thực dương $x, y, z$ thỏa mãn $xyz = 1$. Chứng minh rằng:\n$$\\dfrac{x^3 + 1}{\\sqrt{x^4 + y + z}} + \\dfrac{y^3 + 1}{\\sqrt{y^4 + z + x}} + \\dfrac{z^3 + 1}{\\sqrt{z^4 + x + y}} \\ge 2\\sqrt{xy + yz + zx}.$$",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-kien-an-hai-phong-5",
+    "label": "Câu 5",
+    "text": "Cho tập hợp $A = \\{\\sqrt{1}; \\sqrt{2}; \\sqrt{3}; \\dots; \\sqrt{2026}\\}$. Chứng minh rằng trong 91 số khác nhau bất kì được lấy ra từ tập hợp $A$ luôn luôn tồn tại hai số $x$ và $y$ sao cho $|x - y| < \\dfrac{1}{2}$.",
     "topics": [
      "to-hop"
     ],
