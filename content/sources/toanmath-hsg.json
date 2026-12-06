@@ -329,6 +329,112 @@
   ]
  },
  {
+  "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a",
+  "kind": "hsg",
+  "title": "Đề chọn học sinh giỏi tỉnh Toán 9 năm 2026 – 2027 sở GD&ĐT Nghệ An (bảng A)",
+  "grade": 9,
+  "year": 2027,
+  "province": "Nghệ An",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-hoc-sinh-gioi-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-1a",
+    "label": "Câu 1a",
+    "text": "Chứng minh rằng $5n(2n^2 + 7)$ chia hết cho $15$ với mọi số nguyên $n$.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-1b",
+    "label": "Câu 1b",
+    "text": "Một cơ sở sản xuất bánh kẹo đóng gói 95 chiếc bánh trung thu vào hai loại hộp theo quy định: hộp nhỏ đựng 4 chiếc bánh và hộp lớn đựng 9 chiếc bánh. Hỏi cơ sở sản xuất cần dùng bao nhiêu hộp mỗi loại để đóng gói hết số bánh trên mà hộp nào cũng đủ số bánh theo quy định?",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-2a",
+    "label": "Câu 2a",
+    "text": "Giải phương trình:\n$$\\dfrac{2x + 9}{x^4 + 2x^3} + \\dfrac{8}{x^2} = 1$$",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-2b",
+    "label": "Câu 2b",
+    "text": "Giải hệ phương trình:\n$$\\begin{cases} (x - 1)(x^2 + y^2) + 2 = 2x \\\\ x^9 + xy^8 = (y^8 + y^{16})(2 - x^2) \\end{cases}$$",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-3",
+    "label": "Câu 3",
+    "text": "Trong tháng 12, công ty A sản xuất một loại sản phẩm. Chi phí nhân công là 225 triệu đồng. Biết rằng nếu sản xuất $x$ sản phẩm thì mỗi sản phẩm phải bỏ ra $0{,}001x^2 - 0{,}01x + 50$ triệu đồng cho chi phí máy móc. Hỏi công ty cần sản xuất bao nhiêu sản phẩm để chi phí trung bình cho mỗi sản phẩm là nhỏ nhất?",
+    "topics": [
+     "bat-dang-thuc",
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-4",
+    "label": "Câu 4",
+    "text": "Trong giờ hoạt động ngoại khóa, một giáo viên tổ chức trò chơi bốc thăm trúng thưởng như sau: Mỗi học sinh chọn ngẫu nhiên 4 số khác nhau từ 1 đến 6 rồi tính tổng lập phương các số thu được. Nếu học sinh nào có kết quả là một số chia hết cho 9 thì học sinh đó được nhận phần thưởng đặc biệt. Bình là một học sinh tham gia trò chơi. Tính xác suất để Bình nhận được phần thưởng đặc biệt.",
+    "topics": [
+     "to-hop",
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-5a",
+    "label": "Câu 5a",
+    "text": "Cho tam giác nhọn $ABC$ có $AB < AC$. Gọi $I$ là giao điểm của 3 đường phân giác trong. Đường tròn tâm $I$ tiếp xúc với ba cạnh $BC, CA, AB$ lần lượt tại $D, E, F$. Đường thẳng $EF$ cắt $BI$ tại $K$, cắt $DI$ tại $P$.\n\nChứng minh $\\widehat{AFE} = 90^\\circ - \\dfrac{\\widehat{BAC}}{2}$ và $\\widehat{IKE} = \\widehat{ICA}$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-5b",
+    "label": "Câu 5b",
+    "text": "Cho tam giác nhọn $ABC$ có $AB < AC$. Gọi $I$ là giao điểm của 3 đường phân giác trong. Đường tròn tâm $I$ tiếp xúc với ba cạnh $BC, CA, AB$ lần lượt tại $D, E, F$. Đường thẳng $EF$ cắt $BI$ tại $K$, cắt $DI$ tại $P$.\n\nĐường thẳng qua $K$ song song với $AB$ cắt $BC$ tại điểm $M$. Chứng minh $M$ là trung điểm của $BC$ và ba điểm $A, P, M$ thẳng hàng.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-5c",
+    "label": "Câu 5c",
+    "text": "Cho tam giác nhọn $ABC$ có $AB < AC$. Gọi $I$ là giao điểm của 3 đường phân giác trong. Đường tròn tâm $I$ tiếp xúc với ba cạnh $BC, CA, AB$ lần lượt tại $D, E, F$. Đường thẳng $EF$ cắt $BI$ tại $K$, cắt $DI$ tại $P$.\n\nCho $\\widehat{BAC} = 60^\\circ$. Đường thẳng qua $P$ song song với $BC$ cắt $AB, AC$ lần lượt tại $Q, R$. Gọi $S_1$ là diện tích tứ giác $AEIF$ và $S_2$ là diện tích tam giác $IQR$. Chứng minh rằng:\n$$S_1^2 + 20S_2^2 > 9S_1 S_2$$",
+    "topics": [
+     "hinh-hoc",
+     "bat-dang-thuc"
+    ],
+    "level": 3
+   },
+   {
+    "id": "tm-hsg9-tinh-toan-9-nam-2026-2027-so-gddt-nghe-an-bang-a-6",
+    "label": "Câu 6",
+    "text": "Người ta lập trình một trò chơi trên máy tính như sau: Cho hai đường thẳng song song $d_1$ và $d_2$ cách nhau $1\\text{ cm}$; trên mỗi đường thẳng có 2026 điểm phân biệt thỏa mãn trong tất cả các đoạn thẳng nối một điểm trên $d_1$ với một điểm trên $d_2$, không có ba đoạn thẳng nào cùng đi qua một điểm. Mỗi khi người chơi nhấn nút, máy tính vẽ 2026 đoạn thẳng từ các điểm đã cho thỏa mãn 2 điều kiện:\n\ni) Mỗi đoạn thẳng nối một điểm trên $d_1$ với một điểm trên $d_2$;\n\nii) Không có hai đoạn thẳng nào có chung đầu mút.\n\nĐồng thời máy tính đưa ra kết quả tổng độ dài của 2026 đoạn thẳng đó. Người thắng cuộc là người có kết quả lớn nhất. Biết rằng An là người thắng cuộc trong trò chơi và không còn cách vẽ nào khác để thắng An. Chứng minh rằng kết quả của An lớn hơn $2026\\text{ cm}$ và tổng số giao điểm của các đoạn thẳng máy tính vẽ cho An lớn hơn $2026000$ điểm.",
+    "topics": [
+     "to-hop",
+     "hinh-hoc"
+    ],
+    "level": 4
+   }
+  ]
+ },
+ {
   "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-phuong-vinh-phu-nghe-an",
   "kind": "hsg",
   "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 phường Vinh Phú – Nghệ An",
