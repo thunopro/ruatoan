@@ -794,6 +794,146 @@
   ]
  },
  {
+  "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai",
+  "kind": "hsg",
+  "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 xã Bản Lầu – Lào Cai",
+  "grade": 9,
+  "year": 2027,
+  "province": "Lào Cai",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-1-1",
+    "label": "Câu 1.1",
+    "text": "Cho biểu thức $M = \\dfrac{x\\sqrt{x}+4}{x-\\sqrt{x}-2} - \\dfrac{\\sqrt{x}-2}{\\sqrt{x}+1} + \\dfrac{\\sqrt{x}+2}{2-\\sqrt{x}}$ với $x \\ge 0, x \\ne 4$. Rút gọn $M$.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-1-2",
+    "label": "Câu 1.2",
+    "text": "Với $x = 1 + \\sqrt[3]{3} + \\sqrt[3]{9}$, tính giá trị biểu thức $P = \\sqrt{x^3 - 3x^2 - 6x + 2021}$.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-2",
+    "label": "Câu 2",
+    "text": "Cho phương trình $x^2 - 4x + m - 2 = 0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1, x_2$ thỏa mãn $x_1^2 - 4x_2 + x_1 x_2 = -8$.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-3",
+    "label": "Câu 3",
+    "text": "Bạn Lan chọn ngẫu nhiên, với khả năng như nhau, một số tự nhiên $x$ thỏa mãn $200 < x < 800$. Tính xác suất để số được chọn chia hết cho $6$.",
+    "topics": [
+     "to-hop",
+     "so-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-4",
+    "label": "Câu 4",
+    "text": "Hai địa điểm $A$ và $B$ cách nhau $105\\text{ km}$. Cùng một lúc, một xe máy xuất phát từ $A$ đi đến $B$, một ô tô xuất phát từ $B$ đi đến $A$. Sau khi hai xe gặp nhau, xe máy đi thêm $1\\text{ giờ } 45\\text{ phút}$ thì đến $B$. Biết vận tốc của mỗi xe không đổi và vận tốc ô tô lớn hơn vận tốc xe máy $18\\text{ km/h}$. Tính vận tốc mỗi xe.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-5-1",
+    "label": "Câu 5.1",
+    "text": "Cho $3x + 2y = 5$ với $x, y$ là các số thực. Tìm giá trị nhỏ nhất của $A = 3x^2 + 2y^2$.",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-5-2",
+    "label": "Câu 5.2",
+    "text": "Cho $a, b, c$ dương, $a + b + c \\le 3$. Chứng minh $\\left(1 + \\dfrac{1}{a}\\right)\\left(1 + \\dfrac{1}{b}\\right)\\left(1 + \\dfrac{1}{c}\\right) \\ge 8$.",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-6-1",
+    "label": "Câu 6.1",
+    "text": "Tìm số nguyên $x$ sao cho $x^2 - 3x + 2 = p$, với $p$ là số nguyên tố.",
+    "topics": [
+     "so-hoc",
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-6-2",
+    "label": "Câu 6.2",
+    "text": "Tìm tất cả các nghiệm nguyên của phương trình $3x^2 - 6x + 2y^2 = 26$.",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-7a",
+    "label": "Câu 7a",
+    "text": "Cho nửa đường tròn $(O)$ đường kính $AB$. Vẽ tia tiếp tuyến $Ax$ cùng phía với nửa đường tròn đường kính $AB$. Lấy một điểm $M$ trên tia $Ax$ ($M \\ne A$). Vẽ tiếp tuyến $MC$ với nửa đường tròn $(O)$ ($C$ là tiếp điểm). Vẽ $AC$ cắt $OM$ tại $E$. Vẽ $MB$ cắt nửa đường tròn $(O)$ tại $D$ ($D \\ne B$).\n\nChứng minh bốn điểm $A, M, D, E$ cùng thuộc một đường tròn.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-7b",
+    "label": "Câu 7b",
+    "text": "Cho nửa đường tròn $(O)$ đường kính $AB$. Vẽ tia tiếp tuyến $Ax$ cùng phía với nửa đường tròn đường kính $AB$. Lấy một điểm $M$ trên tia $Ax$ ($M \\ne A$). Vẽ tiếp tuyến $MC$ với nửa đường tròn $(O)$ ($C$ là tiếp điểm). Vẽ $AC$ cắt $OM$ tại $E$. Vẽ $MB$ cắt nửa đường tròn $(O)$ tại $D$ ($D \\ne B$).\n\nChứng minh $MA^2 = MD \\cdot MB$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-7c",
+    "label": "Câu 7c",
+    "text": "Cho nửa đường tròn $(O)$ đường kính $AB$. Vẽ tia tiếp tuyến $Ax$ cùng phía với nửa đường tròn đường kính $AB$. Lấy một điểm $M$ trên tia $Ax$ ($M \\ne A$). Vẽ tiếp tuyến $MC$ với nửa đường tròn $(O)$ ($C$ là tiếp điểm). Vẽ $AC$ cắt $OM$ tại $E$. Vẽ $MB$ cắt nửa đường tròn $(O)$ tại $D$ ($D \\ne B$).\n\nVẽ $CH$ vuông góc với $AB$ ($H \\in AB$), $CH$ cắt $MB$ tại $N$. Chứng minh rằng $EN \\parallel AH$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-7d",
+    "label": "Câu 7d",
+    "text": "Cho nửa đường tròn $(O)$ đường kính $AB$. Vẽ tia tiếp tuyến $Ax$ cùng phía với nửa đường tròn đường kính $AB$. Lấy một điểm $M$ trên tia $Ax$ ($M \\ne A$). Vẽ tiếp tuyến $MC$ với nửa đường tròn $(O)$ ($C$ là tiếp điểm). Vẽ $AC$ cắt $OM$ tại $E$. Vẽ $MB$ cắt nửa đường tròn $(O)$ tại $D$ ($D \\ne B$).\n\nVẽ $CH$ vuông góc với $AB$ ($H \\in AB$), $CH$ cắt $MB$ tại $N$. Chứng minh rằng $MB$ đi qua trung điểm của đoạn thẳng $CH$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-ban-lau-lao-cai-8",
+    "label": "Câu 8",
+    "text": "Trên bàn có $2026$ tấm thẻ được đánh số từ $1$ đến $2026$. Hai bạn Minh và Nguyệt tiến hành trò chơi bằng cách thay phiên nhau lấy thẻ, đến lượt chơi mỗi bạn sẽ lấy một thẻ cho đến khi hết tấm thẻ trên bàn. Sau đó mỗi người cộng số trên các thẻ mà mình có, ai ra số chẵn sẽ thắng. Nếu Minh chơi trước thì bạn nào có chiến thuật để luôn thắng và chiến thuật đó như thế nào?",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
   "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-vong-2-nam-2026-2027-phuong-truong-vinh-nghe",
   "kind": "hsg",
   "title": "Đề chọn đội tuyển HSG Toán 9 vòng 2 năm 2026 – 2027 phường Trường Vinh – Nghệ An",
