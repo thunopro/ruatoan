@@ -934,6 +934,135 @@
   ]
  },
  {
+  "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai",
+  "kind": "hsg",
+  "title": "Đề chọn đội tuyển HSG Toán 9 năm 2026 – 2027 xã Văn Bàn – Lào Cai",
+  "grade": 9,
+  "year": 2027,
+  "province": "Lào Cai",
+  "sourceName": "toanmath.com",
+  "sourceUrl": "https://thcs.toanmath.com/2026/12/de-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai.html",
+  "problems": [
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-1-1a",
+    "label": "Câu 1.1a",
+    "text": "Cho biểu thức: $$P = \\left( 1 - \\dfrac{x - 3\\sqrt{x}}{x - 9} \\right) : \\left( \\dfrac{3 - \\sqrt{x}}{\\sqrt{x} - 2} + \\dfrac{\\sqrt{x} - 2}{3 + \\sqrt{x}} - \\dfrac{9 - x}{x + \\sqrt{x} - 6} \\right)$$ với $x \\ge 0$, $x \\ne 4$, $x \\ne 9$.\n\nRút gọn biểu thức $P$.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-1-1b",
+    "label": "Câu 1.1b",
+    "text": "Cho biểu thức: $$P = \\left( 1 - \\dfrac{x - 3\\sqrt{x}}{x - 9} \\right) : \\left( \\dfrac{3 - \\sqrt{x}}{\\sqrt{x} - 2} + \\dfrac{\\sqrt{x} - 2}{3 + \\sqrt{x}} - \\dfrac{9 - x}{x + \\sqrt{x} - 6} \\right)$$ với $x \\ge 0$, $x \\ne 4$, $x \\ne 9$.\n\nTìm $x > 0$ để $A = \\dfrac{3}{x \\cdot P} - \\dfrac{2}{x}$ đạt giá trị lớn nhất.",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-1-2",
+    "label": "Câu 1.2",
+    "text": "Cho 3 số thực $x, y, z$ thỏa mãn điều kiện: $x + y + z = 0$ và $xyz \\ne 0$. Chứng minh rằng:\n$$\\dfrac{x^2}{y^2 + z^2 - x^2} + \\dfrac{y^2}{z^2 + x^2 - y^2} + \\dfrac{z^2}{x^2 + y^2 - z^2} = -\\dfrac{3}{2}.$$",
+    "topics": [
+     "dai-so"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-2",
+    "label": "Câu 2",
+    "text": "Cho phương trình: $2x^2 + 2(m + 1)x + m^2 + 4m + 3 = 0$. Tìm $m$ để phương trình có hai nghiệm $x_1, x_2$ và $A = |x_1 x_2 - 2(x_1 + x_2)|$ đạt giá trị lớn nhất.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-3a",
+    "label": "Câu 3a",
+    "text": "Có ba chiếc bình khác nhau, mỗi bình chứa 3 tấm thẻ được đánh số 1, 2, 3. Từ mỗi bình rút ngẫu nhiên một tấm thẻ. Tính xác suất của biến cố $A$: \"Tổng số ghi trên 3 tấm thẻ bằng 6\".",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-3b",
+    "label": "Câu 3b",
+    "text": "Có ba chiếc bình khác nhau, mỗi bình chứa 3 tấm thẻ được đánh số 1, 2, 3. Từ mỗi bình rút ngẫu nhiên một tấm thẻ. Tính xác suất của biến cố $B$: \"Tích 3 số ghi trên 3 tấm thẻ là số lẻ\".",
+    "topics": [
+     "to-hop"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-4",
+    "label": "Câu 4",
+    "text": "Hai xe ô tô cùng đi từ cảng Dung Quất đến khu du lịch Sa Huỳnh, xe thứ hai đến sớm hơn xe thứ nhất là 1 giờ. Lúc trở về, xe thứ nhất tăng vận tốc thêm 5 km mỗi giờ, xe thứ hai vẫn giữ nguyên vận tốc nhưng dừng lại nghỉ ở một điểm trên đường hết 40 phút, sau đó về đến cảng Dung Quất cùng lúc với xe thứ nhất. Tìm vận tốc ban đầu của mỗi xe, biết chiều dài quãng đường từ cảng Dung Quất đến khu du lịch Sa Huỳnh là 120 km và khi đi hay về hai xe đều xuất phát cùng một lúc.",
+    "topics": [
+     "phuong-trinh"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-5",
+    "label": "Câu 5",
+    "text": "Cho $a, b, c$ là các số thực dương. Chứng minh rằng:\n$$\\dfrac{ab}{a + 3b + 2c} + \\dfrac{bc}{b + 3c + 2a} + \\dfrac{ca}{c + 3a + 2b} \\le \\dfrac{a + b + c}{6}.$$",
+    "topics": [
+     "bat-dang-thuc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-6a",
+    "label": "Câu 6a",
+    "text": "Chứng minh rằng $n^4 - 10n^2 + 9$ chia hết cho 384 với mọi $n$ lẻ và $n \\in \\mathbb{Z}$.",
+    "topics": [
+     "so-hoc"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-6b",
+    "label": "Câu 6b",
+    "text": "Tìm nghiệm nguyên của phương trình: $7(x^2 + xy + y^2) = 39(x + y)$.",
+    "topics": [
+     "nghiem-nguyen"
+    ],
+    "level": 2
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-7a",
+    "label": "Câu 7a",
+    "text": "Cho đường tròn $(O; R)$, đường kính $AB$ vuông góc với dây $CD$ tại điểm $I$ ($I$ nằm giữa $A$ và $O$). Lấy điểm $E$ bất kì trên cung nhỏ $BC$ ($E$ khác $B$ và $C$). $AE$ cắt $CD$ tại $K$.\n\nChứng minh bốn điểm $K, E, B, I$ cùng thuộc một đường tròn.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-7b",
+    "label": "Câu 7b",
+    "text": "Cho đường tròn $(O; R)$, đường kính $AB$ vuông góc với dây $CD$ tại điểm $I$ ($I$ nằm giữa $A$ và $O$). Lấy điểm $E$ bất kì trên cung nhỏ $BC$ ($E$ khác $B$ và $C$). $AE$ cắt $CD$ tại $K$.\n\nChứng minh $AK \\cdot AE = AI \\cdot AB$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 1
+   },
+   {
+    "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-nam-2026-2027-xa-van-ban-lao-cai-7c",
+    "label": "Câu 7c",
+    "text": "Cho đường tròn $(O; R)$, đường kính $AB$ vuông góc với dây $CD$ tại điểm $I$ ($I$ nằm giữa $A$ và $O$). Lấy điểm $E$ bất kì trên cung nhỏ $BC$ ($E$ khác $B$ và $C$). $AE$ cắt $CD$ tại $K$. Gọi $P$ là giao điểm của tia $BE$ và tia $DC$, $Q$ là giao điểm của $AP$ và $BK$.\n\nChứng minh $IK$ là phân giác của góc $\\widehat{EIQ}$. Chứng minh $OQ$ là tiếp tuyến của đường tròn ngoại tiếp tam giác $PQE$.",
+    "topics": [
+     "hinh-hoc"
+    ],
+    "level": 3
+   }
+  ]
+ },
+ {
   "id": "tm-hsg9-chon-doi-tuyen-hsg-toan-9-vong-2-nam-2026-2027-phuong-truong-vinh-nghe",
   "kind": "hsg",
   "title": "Đề chọn đội tuyển HSG Toán 9 vòng 2 năm 2026 – 2027 phường Trường Vinh – Nghệ An",
